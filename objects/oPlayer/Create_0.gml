@@ -6,3 +6,5 @@ dir_h = 0 // Horizontal direction
 dir_v = 0 // Vertical direction
 
 current_weapon = instance_create_layer(x,y,layer,oWeapon)
+
+z = 0
