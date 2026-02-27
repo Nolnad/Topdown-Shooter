@@ -4,3 +4,5 @@ shoot_del_max = 7;
 bullet_spread = 7
 
 dir_shoot =  0;
+
+z = 0

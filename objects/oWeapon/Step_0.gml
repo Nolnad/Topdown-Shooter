@@ -6,7 +6,9 @@ if (key_shoot) {
 	if shoot_del <= 0 {
 		dir_shoot += random_range(-bullet_spread,bullet_spread)
 		with instance_create_layer(x,y,layer,oBullet) {
+			z = other.z
 			dir = other.dir_shoot;
+			image_angle = dir;
 		}
 		shoot_del = shoot_del_max
 	}

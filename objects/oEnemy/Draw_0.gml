@@ -1,4 +1,4 @@
-draw_self();
+draw_object()
 
 if flash > 0 {
 	shader_set(shFlash);
